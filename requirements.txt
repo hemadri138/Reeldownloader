@@ -1,0 +1,6 @@
+Flask==3.0.3
+flask-cors==4.0.0  # Added this for CORS support
+yt-dlp==2024.10.7
+requests==2.32.3
+
+gunicorn==21.2.0
